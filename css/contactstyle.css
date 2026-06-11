@@ -1,0 +1,85 @@
+.my-lines {
+    border: 1px solid rgb(0, 125, 255);
+    width: 90px;
+    height: 1px;
+    background-color: rgb(0, 125, 255);
+}
+
+.contact-section {
+    margin-left: 350px;
+    padding-left: 100px;
+    padding-top: 40px;
+    font-family: 'Arial', Times, serif, Helvetica, sans-serif;
+    margin-bottom: 50px;
+}
+
+.p2p {
+    margin-bottom: 40px;
+    line-height: 1.5;
+}
+
+.ace {
+    display: flex;
+    gap: 20%;
+}
+
+.img-h3 {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    line-height: 2;
+}
+
+.img-h3 img {
+    border: 7px solid rgb(220, 235, 255);
+    border-radius: 50%;
+    background-color: rgb(220, 235, 255);
+}
+
+.your {
+    display: flex;
+    gap: 20px;
+}
+
+.your input {
+    width: 290px;
+    height: 30px;
+    border: 1px solid rgb(204, 204, 204);
+}
+
+.subject input {
+    width: 600px;
+    height: 30px;
+    border: 1px solid rgb(204, 204, 204);
+}
+
+.message input {
+    width: 600px;
+    height: 110px;
+    border: 1px solid rgb(204, 204, 204);
+}
+
+.form button {
+    background-color: rgb(0, 152, 229);
+    color: white;
+    border-radius: 20px;
+    border: none;
+    width: 130px;
+    height: 40px;
+    margin-left: 250px;
+}
+
+.email {
+    display: flex;
+    gap: 10px;
+}
+
+.call {
+    display: flex;
+    gap: 10px;
+}
+
+.adress {
+    display: flex;
+    gap: 10px;
+}

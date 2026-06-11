@@ -1,0 +1,95 @@
+.lines {
+    border: 1px solid rgb(0, 125, 255);
+    width: 90px;
+    height: 1px;
+    background-color: rgb(0, 125, 255);
+}
+.resume-section {
+    margin-left: 350px;
+    padding-left: 100px;
+    padding-top: 50px;
+    font-family: 'Times New Roman', Times, serif, Helvetica, sans-serif;
+}
+.resume-about {
+    flex-direction: column;
+    gap: 10px;
+}
+.resume-about .p {
+    margin-bottom: 30px;
+    line-height: 1.9;
+}
+.resume-section {
+    margin-left: 300px;
+    padding-left: 100px;
+    padding-top: 50px;
+    font-family: 'Times New Roman', Times, serif, Helvetica, sans-serif;
+}
+.edu-exp{
+    display: flex;
+    flex-direction: column;
+}
+.skills{
+    display: flex;
+    flex-direction: column;
+}
+.my-information{
+    display: flex;
+    line-height: 2.1;
+    gap: 150px;
+    font-size: 14px;
+    font-family: "Roboto", Arial, sans-serif
+}
+.my-information{
+  position: relative; 
+}
+
+
+.my-information::before {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 100%;
+  background: #149DDD;
+  top: 0;
+  left: -30px; 
+}
+
+.my-information::after {
+  content: "";
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border: 2px solid #149DDD;
+  background: #fff;
+  border-radius: 50%;
+  top: 0;
+  left: -38px; 
+}
+                    
+.skills{
+  position: relative; 
+}
+
+
+.skills::before {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 100%;
+  background: #149DDD;
+  top: 0;
+  left: -30px; 
+}
+
+.skills::after {
+  content: "";
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border: 2px solid #149DDD;
+  background: #fff;
+  border-radius: 50%;
+  top: 0;
+  left: -38px; 
+}
+

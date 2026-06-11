@@ -1,0 +1,64 @@
+.lines {
+    border: 1px solid rgb(0, 125, 255);
+    width: 90px;
+    height: 1px;
+    background-color: rgb(0, 125, 255);
+}
+.services-section {
+    margin-left: 350px;
+    padding-left: 100px;
+    padding-top: 50px;
+    font-family: 'Helvetica', Times, serif, Helvetica, sans-serif;
+}
+.services-about {
+    flex-direction: column;
+    gap: 10px;
+}
+.services-about .p {
+    margin-bottom: 30px;
+    line-height: 1.9;
+}
+.emojis a{
+    text-decoration: none;
+    color: rgb(31, 31, 31);
+    line-height: 1.8;
+}
+.suitcase{
+    display: flex;
+    flex-direction: column;
+}
+.emojis img:hover{
+    border: 1px solid rgb(132,216,255);
+    background-color: rgb(132, 216, 255);
+    border-radius: 50%;
+}
+.emojis img{
+    border: 1px solid rgb(20,157,221);
+    background-color: white;
+    transition: 0.5s;
+}
+.emojis{
+    display: flex;
+    gap: 60px;
+    font-size: 15px;
+}
+.emojis-2{
+        display: flex;
+    gap: 60px;
+    font-size: 15px;
+}
+.emojis-2 img {
+        border: 1px solid rgb(20,157,221);
+    background-color: white;
+    transition: 0.5s;
+}
+.emojis-2 img:hover{
+        border: 1px solid rgb(132,216,255);
+    background-color: rgb(132, 216, 255);
+    border-radius: 50%;
+}
+.emojis-2 a{
+    text-decoration: none;
+    color: rgb(31, 31, 31);
+    line-height: 1.8;
+}

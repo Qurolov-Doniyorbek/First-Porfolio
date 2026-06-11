@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    background-color: rgb(4, 11, 21);
+    width: 270px;
+    height: 100vh;
+    position: fixed;
+}
+
+.my-profile-img img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    border: 10px solid rgb(38, 47, 55);
+    margin-left: 60px;
+    margin-top: 15px;
+}
+
+.border i {
+    border: 10px solid rgb(38, 47, 55);
+    border-radius: 50%;
+    width: 15px;
+    height: 15px;
+    background-color: rgb(38, 47, 55);
+    transition: 0.4s;
+}
+
+.border i:hover {
+    border: 10px solid rgb(0, 208, 255);
+    background-color: rgb(0, 208, 255);
+}
+
+.my-name {
+    color: white;
+    text-align: center;
+    margin-top: 5px;
+    font-family: Roboto, Helvetica, sans-serif;
+}
+
+.container .icons {
+    display: flex;
+    gap: 10px;
+    margin-left: 20px;
+    margin-top: 8px;
+}
+
+.main-navigation a {
+    text-decoration: none;
+    font-size: 19px;
+    color: rgb(139, 148, 153);
+}
+
+.main-navigation a:hover {
+    color: rgb(211, 215, 223);
+}
+
+.main-navigation {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    margin-left: 12px;
+}
+
+.main-navigation i {
+    color: rgb(136, 141, 160);
+    margin-left: 5px;
+}
+
+.main-section {
+    background-image: url(/Img/hero-bg.jpg);
+    background-repeat: no-repeat;
+    height: 100vh;
+    background-size: 100vw;
+}
+
+.main-section div {
+    padding-left: 25%;
+    padding-top: 21%;
+    color: white;
+    font-family: Alex, Helvetica, sans-serif;
+}
+.section-name{
+    font-size: 50px;
+}
+.developer{
+    font-size: 25px;
+}
